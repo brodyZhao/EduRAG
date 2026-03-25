@@ -1,0 +1,29 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 大文件夹 - 重点排除这些！
+models/
+data/
+bert_results/
+volumes/
+milvus_data/
+
+# 文档
+*.pdf
+*.docx
+*.pptx
+*.zip
+
+# 数据库
+*.db
+*.sqlite
+"@ | Out-File -FilePath ".gitignore" -Encoding UTF8
